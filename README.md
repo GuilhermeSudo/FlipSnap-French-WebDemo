@@ -1,2 +1,1 @@
-# FlipSnap-French-WebDemo
-# FlipSnap-French-WebDemo
+Demo web interativa do FlipSnap Français, jogo de aprendizado de francês baseado em repetição espaçada (SRS) e recordação ativa sob tempo. Pratique expressões reais do dia a dia com áudio (TTS), dicas de pronúncia em português, treino oral com microfone e feedback instantâneo direto no navegador.
